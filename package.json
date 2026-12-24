@@ -29,7 +29,7 @@
     "@tensorflow/tfjs": "^4.22.0",
     "@tensorflow/tfjs-converter": "^4.22.0",
     "@tensorflow/tfjs-node": "^4.22.0",
-    "axios": ">=1.13.1 <1.14.0",
+    "axios": ">=1.13.1 <1.23.0",
     "chart.js": "^4.5.0",
     "compression": "^1.8.1",
     "cookie-parser": "^1.4.7",
